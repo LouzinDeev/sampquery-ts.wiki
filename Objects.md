@@ -1,4 +1,3 @@
-# Objects
 ## serverInformationPacket
 ```js
 // TypeScript Interface
