@@ -60,3 +60,18 @@ samp.getServerClientList((info, err) => {
 });
 // This function return's a Array of serverClientListPacketObject / interface Promise. so `info` contains an Object with an array serverClientListPacket data.
 ```
+
+## async sendRCON(password, command)
+```js
+const sampquery = require("@louzindeev/sampquery");
+
+const samp = new sampquery.SampQuery("172.17.78.33", 7777);
+
+samp.sendRCON("changeme", "echo hello", (info, err) => {
+    if(err) {
+        console.log(err);
+        return;
+    }
+    console.log(info);
+});
+```
